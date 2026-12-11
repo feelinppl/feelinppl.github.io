@@ -1,36 +1,40 @@
 # Research page content. Edit this file to update the Research page and the home page.
 #
-# interests: keywords shown as tags on the home page and the Research page.
-# news:      short dated updates shown on the home page (newest first).
-# publications / working_papers / presentations: lists of entries like the example below.
-#
-# Example entry (copy, uncomment and edit):
-# - title: "Title of the Paper"
-#   authors: "Louan Lee, Coauthor Name"
-#   venue: "Journal or Conference Name"
-#   year: 2026
-#   status: "Under review"          # optional
-#   abstract: "One-paragraph abstract shown when the reader clicks Abstract."   # optional
-#   links:                          # optional
-#     - label: "Paper"
-#       url: "https://doi.org/..."
-#     - label: "Preprint"
-#       url: "https://arxiv.org/abs/..."
-#     - label: "Code"
-#       url: "https://github.com/feelinppl/..."
-
-interests:
+# interests:
+  - Multimodal Learning
+  - Sentiment Analysis
+  - Causal Inference
+  - Digital Content Consumption
   - Information Systems
-  - Data Science
-  - Machine Learning
-  # TODO: replace with your own keywords
+  # TODO: edit freely
 
 news:
   # - date: 2026-12
   #   text: "Presented ... at ..."
 
-publications: []
+publications:
+  - title: "지역축제의 경제적 효과: 신용카드 매출 데이터와 이중차분법을 활용한 실증분석"
+    authors: "<strong>이루안</strong>, 유예진, 조대곤"
+    venue: "대한경영학회지 39(8), 1531–1554"
+    year: 2026
+    links:
+      - label: "Scholar"
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rpM3cqgAAAAJ&citation_for_view=rpM3cqgAAAAJ:9yKSN-GCB0IC"
+  - title: "멀티모달 특성을 활용한 유튜브 K-pop 뮤직비디오 소비 예측에 관한 연구"
+    authors: "<strong>이루안</strong>, 조대곤"
+    venue: "한국 IT 서비스학회지 25(4), 153–172"
+    year: 2026
+    links:
+      - label: "Scholar"
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rpM3cqgAAAAJ&citation_for_view=rpM3cqgAAAAJ:d1gkVwhDpl0C"
 
 working_papers: []
 
-presentations: []
+conference_papers:
+  - title: "data2vec과 Tensor Fusion-Mixer (TFM)을 활용한 멀티모달 감성 분석"
+    authors: "<strong>이루안</strong>, 김두훈, 김경호, 조수익, 오근철, 김주원"
+    venue: "한국정보과학회 학술발표논문집, 2088–2090"
+    year: 2023
+    links:
+      - label: "Scholar"
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=ko&user=rpM3cqgAAAAJ&citation_for_view=rpM3cqgAAAAJ:u5HHmVD_uO8C"
