@@ -1,6 +1,21 @@
 # Research page content. Edit this file to update the Research page and the home page.
 #
-# interests:
+# interests:          keywords shown as tags on the home page and the Research page.
+# news:               short dated updates shown on the home page (newest first).
+# publications / working_papers / conference_papers: lists of entries like the example below.
+#
+# Example entry (copy, uncomment and edit):
+# - title: "Title of the Paper"
+#   authors: "<strong>이루안</strong>, Coauthor Name"
+#   venue: "Journal or Conference Name"
+#   year: 2026
+#   status: "Under review"          # optional
+#   abstract: "Abstract shown when the reader clicks Abstract."   # optional
+#   links:                          # optional
+#     - label: "Paper"
+#       url: "https://doi.org/..."
+
+interests:
   - Multimodal Learning
   - Sentiment Analysis
   - Causal Inference
