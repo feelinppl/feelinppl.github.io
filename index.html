@@ -1,4 +1,41 @@
 ---
-layout: home
+layout: single
 author_profile: true
+title: "Louan Lee"
+excerpt: "Ph.D. student in Information Systems at Yonsei University"
+classes: home-landing
 ---
+
+<p class="home-lead">
+  I am a Ph.D. student in <strong>Information Systems</strong> at Yonsei University in Seoul.
+  <!-- TODO: one or two sentences about what you study and why, e.g. "My research looks at ..." -->
+  On this site I keep my research and a blog where I write up data science theory and practical methods as I learn them.
+</p>
+
+<h2 class="home-section">Research interests</h2>
+{% include interest-tags.html %}
+
+{% if site.data.research.news and site.data.research.news.size > 0 %}
+<h2 class="home-section">News</h2>
+<ul class="home-news">
+  {% for n in site.data.research.news limit: 5 %}
+  <li><span class="home-news__date">{{ n.date }}</span>{{ n.text }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h2 class="home-section">Recent posts</h2>
+{% assign recent = site.posts | where_exp: "item", "item.hidden != true" %}
+{% if recent.size > 0 %}
+<ul class="home-posts">
+  {% for post in recent limit: 3 %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <span class="home-posts__date">{{ post.date | date: "%Y.%m.%d" }}</span>
+  </li>
+  {% endfor %}
+</ul>
+<p><a href="{{ '/blog/' | relative_url }}" class="home-more">All posts &rarr;</a></p>
+{% else %}
+<p>No posts yet.</p>
+{% endif %}

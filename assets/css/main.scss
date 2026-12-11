@@ -7,3 +7,63 @@ search: false
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+/* ==========================================================================
+   Custom styles (Louan)
+   ========================================================================== */
+
+$accent: #2f6f8f;
+
+/* home landing */
+.home-lead { font-size: 1.05em; line-height: 1.75; }
+.home-section {
+  margin-top: 2em;
+  padding-bottom: 0.3em;
+  font-size: 1.05em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: $accent;
+  border-bottom: 1px solid mix(#fff, $accent, 80%);
+}
+.home-posts, .home-news { list-style: none; margin-left: 0; padding-left: 0; }
+.home-posts li, .home-news li {
+  display: flex; justify-content: space-between; gap: 1em;
+  padding: 0.45em 0; border-bottom: 1px dashed #e5e5e5;
+}
+.home-news li { justify-content: flex-start; }
+.home-posts__date, .home-news__date {
+  flex-shrink: 0; font-size: 0.8em; color: #888; font-variant-numeric: tabular-nums;
+}
+.home-news__date { min-width: 5.5em; padding-top: 0.15em; }
+.home-more { font-size: 0.85em; }
+
+/* research interest tags */
+.interest-tags { list-style: none; margin: 0.6em 0 1.2em; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45em; }
+.interest-tags li {
+  margin: 0; padding: 0.2em 0.75em; font-size: 0.78em;
+  border-radius: 999px; color: $accent;
+  background: mix(#fff, $accent, 90%);
+  border: 1px solid mix(#fff, $accent, 70%);
+}
+
+/* publication list */
+.pub-list { list-style: none; margin-left: 0; padding-left: 0; }
+.pub {
+  margin: 0 0 1em; padding: 0.7em 1em;
+  border-left: 3px solid $accent; background: #fafbfc; border-radius: 0 6px 6px 0;
+}
+.pub__title { font-weight: 700; line-height: 1.4; }
+.pub__meta { font-size: 0.85em; color: #555; margin-top: 0.2em; }
+.pub__meta > span + span::before { content: " · "; color: #aaa; }
+.pub__status { color: $accent; }
+.pub__links { font-size: 0.8em; margin-top: 0.4em; }
+.pub__link {
+  display: inline-block; margin-right: 0.4em; padding: 0.05em 0.6em;
+  border: 1px solid #d0d7de; border-radius: 4px; text-decoration: none;
+}
+.pub__link:hover { border-color: $accent; }
+.pub__abstract { display: inline; }
+.pub__abstract summary { display: inline-block; cursor: pointer; color: $accent; }
+.pub__abstract[open] { display: block; }
+.pub__abstract p { margin: 0.5em 0 0; font-size: 1.05em; line-height: 1.6; color: #333; }
+.pub-empty, .pub-note { color: #888; font-size: 0.9em; }

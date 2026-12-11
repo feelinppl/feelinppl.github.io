@@ -1,0 +1,36 @@
+# Research page content. Edit this file to update the Research page and the home page.
+#
+# interests: keywords shown as tags on the home page and the Research page.
+# news:      short dated updates shown on the home page (newest first).
+# publications / working_papers / presentations: lists of entries like the example below.
+#
+# Example entry (copy, uncomment and edit):
+# - title: "Title of the Paper"
+#   authors: "Louan Lee, Coauthor Name"
+#   venue: "Journal or Conference Name"
+#   year: 2026
+#   status: "Under review"          # optional
+#   abstract: "One-paragraph abstract shown when the reader clicks Abstract."   # optional
+#   links:                          # optional
+#     - label: "Paper"
+#       url: "https://doi.org/..."
+#     - label: "Preprint"
+#       url: "https://arxiv.org/abs/..."
+#     - label: "Code"
+#       url: "https://github.com/feelinppl/..."
+
+interests:
+  - Information Systems
+  - Data Science
+  - Machine Learning
+  # TODO: replace with your own keywords
+
+news:
+  # - date: 2026-12
+  #   text: "Presented ... at ..."
+
+publications: []
+
+working_papers: []
+
+presentations: []
