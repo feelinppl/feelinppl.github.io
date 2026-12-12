@@ -2,7 +2,7 @@
 #
 # interests:          keywords shown as tags on the home page and the Research page.
 # news:               short dated updates shown on the home page (newest first).
-# publications / working_papers / conference_papers: lists of entries like the example below.
+# publications / working_papers / work_in_progress / conference_papers: lists of entries like the example below.
 #
 # Example entry (copy, uncomment and edit):
 # - title: "Title of the Paper"
@@ -47,6 +47,9 @@ publications:
 
 working_papers:
   - title: "언어적 거리가 해외시장 박스오피스 성과에 미치는 영향: 국제 공동제작과 문화적 거리의 조절효과를 중심으로"
+
+work_in_progress: []
+  # - title: "Title of the project"
 
 conference_papers:
   - title: "data2vec과 Tensor Fusion-Mixer (TFM)을 활용한 멀티모달 감성 분석"

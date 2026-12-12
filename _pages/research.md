@@ -21,6 +21,12 @@ My work sits between information systems and machine learning. I build models th
 {% include pub-list.html items=r.working_papers %}
 {% endif %}
 
+{% if r.work_in_progress.size > 0 %}
+## Work in progress
+
+{% include pub-list.html items=r.work_in_progress %}
+{% endif %}
+
 {% if r.conference_papers.size > 0 %}
 ## Conference papers
 

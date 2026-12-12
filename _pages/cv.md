@@ -23,6 +23,18 @@ permalink: /cv/
 
 {% include pub-list.html items=site.data.research.conference_papers %}
 
+{% if site.data.research.working_papers.size > 0 %}
+## Working papers
+
+{% include pub-list.html items=site.data.research.working_papers %}
+{% endif %}
+
+{% if site.data.research.work_in_progress.size > 0 %}
+## Work in progress
+
+{% include pub-list.html items=site.data.research.work_in_progress %}
+{% endif %}
+
 <!-- TODO: add sections such as Research experience, Teaching, Awards, Skills
 ## Skills
 - Python, PyTorch, R, SQL

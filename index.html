@@ -27,8 +27,21 @@ classes: home-landing
 </ul>
 {% endif %}
 
-<h2 class="home-section">Selected publications</h2>
-{% include pub-list.html items=site.data.research.publications %}
+{% assign r = site.data.research %}
+<h2 class="home-section">Publications</h2>
+{% assign allpubs = r.publications | concat: r.conference_papers %}
+{% include pub-list.html items=allpubs %}
+
+{% if r.working_papers.size > 0 %}
+<h2 class="home-section">Working Papers</h2>
+{% include pub-list.html items=r.working_papers %}
+{% endif %}
+
+{% if r.work_in_progress.size > 0 %}
+<h2 class="home-section">Work in Progress</h2>
+{% include pub-list.html items=r.work_in_progress %}
+{% endif %}
+
 <p><a href="{{ '/research/' | relative_url }}" class="home-more">All research &rarr;</a></p>
 
 {% assign recent = site.posts | where_exp: "item", "item.hidden != true" %}
