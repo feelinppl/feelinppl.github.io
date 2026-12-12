@@ -9,7 +9,8 @@ permalink: /cv/
 ## Education
 
 - **Ph.D. in Information Systems** (in progress) · Yonsei University, Seoul
-<!-- TODO: add earlier degrees, e.g. - **M.S. in ...** · University, Year -->
+- **MSc in Applied Social Data Science** · London School of Economics and Political Science (LSE), London
+<!-- TODO: add years and earlier degrees, e.g. - **B.A. in ...** · University, Year -->
 
 ## Research interests
 
