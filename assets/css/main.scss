@@ -5,6 +5,14 @@ search: false
 
 @charset "utf-8";
 
+/* Typography: Pretendard (Korean + Latin), smaller base size.
+   The theme default grows the base size up to 22px on wide screens. */
+$sans-serif: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+$doc-font-size: 15px;
+$doc-font-size-medium: 15px;
+$doc-font-size-large: 16px;
+$doc-font-size-x-large: 16px;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -71,3 +79,10 @@ $accent: #2f6f8f;
 .home-role { margin: -0.6em 0 1em; font-size: 0.9em; color: #666; letter-spacing: 0.02em; }
 .home-landing .page__title { margin-bottom: 0.2em; }
 .author__avatar img { border-radius: 50%; }
+
+/* typography tweaks */
+body { -webkit-font-smoothing: antialiased; word-break: keep-all; }
+.page__content { line-height: 1.75; }
+.page__content h2 { font-size: 1.35em; }
+.page__title { font-size: 2em; letter-spacing: -0.01em; }
+.pub__title { font-size: 1em; }
