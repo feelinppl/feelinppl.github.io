@@ -74,39 +74,6 @@ permalink: /cv/
 {% endif %}
 
 <section class="cv-row">
-  <h2 class="cv-label">Awards</h2>
-  <div class="cv-body">
-    <ul class="cv-list">
-      <li>1st Place, Beaver Works E-commerce NLP Hackathon, 2023 (team lead)</li>
-      <li>Honorable Mention, 2nd ETRI Human Understanding AI Paper Competition (team lead; selected as one of 7 finalist teams)</li>
-      <li>Academic Excellence Scholarship, Yonsei University, Spring 2008</li>
-      <li>Honorable Mention, Samsung Mobile Display OLED Idea Contest, 2009</li>
-    </ul>
-  </div>
-</section>
-
-<section class="cv-row">
-  <h2 class="cv-label">Professional Experience</h2>
-  <div class="cv-body">
-    <div class="cv-item">
-      <div class="cv-org">WePet BioLab (위펫 바이오랩)</div>
-      <div>Founder &amp; CEO, 2021–2023</div>
-      <ul class="cv-sub"><li>Online commerce and digital content marketing in the pet market; applied text analysis to marketing</li></ul>
-    </div>
-    <div class="cv-item">
-      <div class="cv-org">Richie International</div>
-      <div>Founder &amp; CEO, 2013–2018</div>
-      <ul class="cv-sub"><li>Online commerce and digital content marketing; one of three official importers of a leading Japanese hobby-tool brand in Korea</li></ul>
-    </div>
-    <div class="cv-item">
-      <div class="cv-org">1Day1Song</div>
-      <div>Co-founder, iPhone app planning, 2011</div>
-      <ul class="cv-sub"><li>Angel investment from ignite spark; featured several times as an Editor’s Pick in the App Store Music category</li></ul>
-    </div>
-  </div>
-</section>
-
-<section class="cv-row">
   <h2 class="cv-label">Skills &amp; Certifications</h2>
   <div class="cv-body">
     <ul class="cv-list">
