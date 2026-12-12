@@ -6,10 +6,12 @@ excerpt: "Ph.D. student in Information Systems at Yonsei University"
 classes: home-landing
 ---
 
+<p class="home-role">Ph.D. Student · Information Systems · Yonsei University</p>
+
 <p class="home-lead">
   I am a Ph.D. student in <strong>Information Systems</strong> at Yonsei University in Seoul.
   My research uses multimodal machine learning and causal inference to study how people consume digital content and how local economies respond to events.
-  <!-- TODO: edit this sentence in your own words -->
+  <!-- TODO: edit the sentence above in your own words -->
   On this site I keep my research and a blog where I write up data science theory and practical methods as I learn them.
 </p>
 
@@ -25,9 +27,13 @@ classes: home-landing
 </ul>
 {% endif %}
 
-<h2 class="home-section">Recent posts</h2>
+<h2 class="home-section">Selected publications</h2>
+{% include pub-list.html items=site.data.research.publications %}
+<p><a href="{{ '/research/' | relative_url }}" class="home-more">All research &rarr;</a></p>
+
 {% assign recent = site.posts | where_exp: "item", "item.hidden != true" %}
 {% if recent.size > 0 %}
+<h2 class="home-section">Recent posts</h2>
 <ul class="home-posts">
   {% for post in recent limit: 3 %}
   <li>
@@ -37,6 +43,4 @@ classes: home-landing
   {% endfor %}
 </ul>
 <p><a href="{{ '/blog/' | relative_url }}" class="home-more">All posts &rarr;</a></p>
-{% else %}
-<p>No posts yet.</p>
 {% endif %}

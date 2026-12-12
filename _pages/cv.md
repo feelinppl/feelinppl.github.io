@@ -9,15 +9,21 @@ permalink: /cv/
 ## Education
 
 - **Ph.D. in Information Systems** (in progress) · Yonsei University, Seoul
-<!-- - **M.S. in ...**, University, Year -->
-<!-- - **B.S. in ...**, University, Year -->
+<!-- TODO: add earlier degrees, e.g. - **M.S. in ...** · University, Year -->
 
-## Research experience
+## Research interests
 
-<!-- - **Role**, Lab or Project, Year – Year -->
-To be updated.
+{% include interest-tags.html %}
 
+## Journal articles
+
+{% include pub-list.html items=site.data.research.publications %}
+
+## Conference papers
+
+{% include pub-list.html items=site.data.research.conference_papers %}
+
+<!-- TODO: add sections such as Research experience, Teaching, Awards, Skills
 ## Skills
-
-<!-- e.g. Python, R, SQL · Machine learning · Causal inference -->
-To be updated.
+- Python, PyTorch, R, SQL
+-->
