@@ -13,6 +13,9 @@ $doc-font-size-medium: 15px;
 $doc-font-size-large: 16px;
 $doc-font-size-x-large: 16px;
 
+/* Footer: deep teal instead of the skin's bright blue */
+$footer-background-color: #1f4e66;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -113,3 +116,7 @@ body { -webkit-font-smoothing: antialiased; word-break: keep-all; }
   .cv-row { grid-template-columns: 1fr; }
   .page__content .cv-label { margin-bottom: 0.4em; }
 }
+
+/* footer links on the darker background */
+.page__footer a { color: #fff; }
+.page__footer a:hover { color: #cfe3ee; }
